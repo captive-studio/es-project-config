@@ -14,7 +14,7 @@
   "devDependencies": {
     "@captive/plop-config": "workspace:*",
     "plop": "4.0.4",
-    "vite": "8.2.4",
+    "vite": "8.2.6",
     "vitest": "4.1.11"
   }
 }
